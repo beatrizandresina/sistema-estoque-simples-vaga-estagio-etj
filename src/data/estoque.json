@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "nome": "Fogão 4 bocas",
+        "quantidade": 10,
+        "categoria": "eletrodoméstico",
+        "preco": 900
+    },
+    {
+        "id": 2,
+        "nome": "Geladeira 400L",
+        "quantidade": 5,
+        "categoria": "eletrodoméstico",
+        "preco": 4000
+    }
+]
