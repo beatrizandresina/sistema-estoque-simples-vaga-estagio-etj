@@ -1,73 +1,59 @@
-# sistema-estoque-simples-vaga-estagio-etj
-Criação de uma interface (front-end) em React de um sistema simples de estoque, consumindo dados fictícios (mock API) e demonstrando boas práticas.
+# sistema-estoque-simples-vaga-estagio-etj-beatriz
+Criação de uma interface (front-end) em React de um sistema simples de estoque, consumindo dados fictícios (mock API).
 
-# Getting Started with Create React App
+![imagem-do-sistema](image.png)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Funcionalidades
 
-## Available Scripts
+O sistema permite realizar as quatro operações básicas de um sistema de dados (CRUD):
+* **Create (Cadastrar):** Adicionar novos produtos com nome, categoria, quantidade e preço.
+* **Read (Listar):** Visualizar a lista de produtos atualizada.
+* **Update (Editar):** Alterar informações de um produto já existente através de um modal de manutenção.
+* **Delete (Excluir):** Remover produtos do estoque com confirmação de segurança.
 
-In the project directory, you can run:
+## Tecnologias Utilizadas
 
-### `npm start`
+* **React** (useState, useEffect, Props).
+* **JavaScript** (Async/Await, Filter, Map).
+* **MockAPI** Utilizado para simular um back-end e persistir os dados na nuvem.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## O que eu aprendi neste projeto?
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Como iniciante em desenvolvimento Web, este projeto foi fundamental para eu entender:
+1.  Como o `useState` gerencia o que aparece na tela.
+2.  Como o `useEffect` controla as requisições para a API.
+3.  O uso de `Props` para enviar dados e funções entre pai e filho.
+4.  Como usar o `fetch` para realizar operações assíncronas (GET, POST, PUT e DELETE).
 
-### `npm test`
+## Como rodar o projeto localmente
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+* ### Pré-requisitos
 
-### `npm run build`
+Antes de começar, certifique-se de ter instalado:
+* [Node.js](https://nodejs.org/)
+* [Git](https://git-scm.com/)
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+1. Clone este repositório:
+   ``` git clone https://github.com/beatrizandresina/sistema-estoque-simples-vaga-estagio-etj-beatriz.git ```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-### `npm run eject`
+2. Entre na pasta do projeto:
+``` cd sistema-estoque-simples-vaga-estagio-etj-beatriz ```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+3. Instale as dependências do Node.js:
+``` npm install ```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+4. Inicie o servidor de desenvolvimento:
+``` npm start ```
 
-## Learn More
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+5. O projeto abrirá automaticamente no seu navegador no endereço `http://localhost:3000`.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+*Este projeto utiliza o MockAPI para fins de estudo. O link da API está incluso no código para facilitar a visualização das funcionalidades.*
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
